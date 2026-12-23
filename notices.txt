@@ -27,6 +27,8 @@ THE SOFTWARE.
 
 The shell on the back of the machine's hand: Model created with Meshy (https://www.meshy.ai), from a picture of our own design, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by us: cleaned, fitted, cut, bent and reduced.
 
+The raised leaves on the armour plates of the machine's five fingers (taken off the surface of the same shell and laid over plates of our own): Model created with Meshy (https://www.meshy.ai), from a picture of our own design, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by us: cleaned, fitted, cut, bent and reduced.
+
 Everything else was made for this page: the code, the rest of the hand, gloves and sleeves (carved out of formulas by our own program), the wall, the paint, and the sounds (made by the browser while the page runs). No outside data, pictures, recordings or fonts are used. The typeface is one that is already on your device. The code, the texts and the sounds were written by Claude, an AI coding agent, for the person who publishes this page.
 
 METHODS
