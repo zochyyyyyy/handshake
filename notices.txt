@@ -1,0 +1,46 @@
+HOW DO YOU DO: NOTICES
+
+This page uses one library that others wrote:
+
+three.js (https://threejs.org), version 0.188
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+The shell on the back of the machine's hand: Model created with Meshy (https://www.meshy.ai), from a picture of our own design, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Changed by us: cleaned, fitted, cut, bent and reduced.
+
+Everything else was made for this page: the code, the rest of the hand, gloves and sleeves (carved out of formulas by our own program), the wall, the paint, and the sounds (made by the browser while the page runs). No outside data, pictures, recordings or fonts are used. The typeface is one that is already on your device. The code, the texts and the sounds were written by Claude, an AI coding agent, for the person who publishes this page.
+
+METHODS
+
+The arm: three links, inertia, limited torque, 480 steps a second. It is moved by impedance control (N. Hogan, 1985): it acts like a spring whose rest point moves the way it expects your hand to move, and it is stiffer the surer it is.
+
+The rubber between the palms: a damped spring that slips when it is pulled harder than the two grips can hold.
+
+What it learns: rhythm, number of shakes, size, first direction, how long you stay after the last shake, grip, height, distance and the moment to close its fingers are each a running estimate with its own doubt (a normal distribution with unknown mean and variance). During a handshake 40 possible rhythms are weighed against what the fingers feel, 96 times a second. After it, the whole movement is read once more: where it began, how fast it was, what shape it had.
+
+The test: 240 simulated people (numbers 10001 to 10240) with their own rhythm, size, count, strength, trembling and changes from one handshake to the next; 23 of them hold still, 22 draw rounds, 6 hardly stop. They were used once, after the learning was finished (an earlier run was stopped and thrown away unread, because the elbow had got a stop). "Learned badly" was fixed before the test: over the last three of ten handshakes more than 3 cm beside the wish, or letting go more than 0.3 seconds wrong, or a rhythm more than a quarter wrong. 32 of 240 fell under it: 15 of 189 ordinary people, 6 of 22 who draw rounds, 11 of 23 who hold still. A hand that only follows and has no memory pulls against the same people with 8.5 to 8.8 newtons, each time, and strays 2.2 to 2.3 cm.
+
+Known fault, found after the test: during the first tenth of a second the hands settle into each other. Whoever shakes already then is felt from the wrong middle, and the hand can take down first for up first.
+
+Simulated people are not people. What real hands do with it has not been measured.
+
+The page sends nothing anywhere. It keeps the handshake it has learned in your browser until you choose "Start from the book again".
